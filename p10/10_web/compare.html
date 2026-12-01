@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>เปรียบเทียบ TOR · ก-10</title><link rel="stylesheet" href="assets/css/site.css"><link rel="stylesheet" href="assets/css/pages.css"></head>
+<body><a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><span class="code">ก-10</span><span><b>ระบบสารบัญไฟล์และการเข้าถึงเอกสาร (File Directory)</b><small>สมาคมฌาปนกิจสงเคราะห์ อสม. · TOR 11 โครงการ</small></span></a>
+<nav class="nav" aria-label="หน้าในโครงการ"><a href="index.html"><span>ภาพรวม</span></a><a href="flow.html"><span>Flow และหน้าเว็บ</span></a><a href="compare.html" aria-current=page><span>เปรียบเทียบ TOR</span></a><a href="tor.html"><span>TOR ฉบับจริง</span></a><button type="button" class="pdfbtn" data-open-docs><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span>เอกสาร PDF</span></button></nav></div></header>
+<main id="main"><div class="head"><div class="wrap"><div class="crumb">TOR 11 โครงการ › ก-10 › เปรียบเทียบ TOR</div><h1>ก-10 ระบบสารบัญไฟล์และการเข้าถึงเอกสาร: เปรียบเทียบ TOR ตัวอย่างกับ TOR ของสมาคม</h1><p class="lead">TOR ก-10 เขียนเรื่องการเก็บไฟล์และสิทธิ์ละเอียดกว่าตัวอย่าง ด้วยเงินราว 12% ของ ก.พ. แต่ยังไม่มีหน้าที่ด่านก่อนเข้า ก-7 ตามผังหลัก และไม่มีกำหนดเวลาแล้วเสร็จ</p><div class="meta"><span>เทียบกับ</span><span><button type="button" class="linkish" data-pdf="../%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%9A%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AF-%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%A7%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B9%80-1.pdf" data-title="PDF-1 ก.พ. ระบบสารบรรณและระบบจัดเก็บเอกสาร">PDF-1 ก.พ. ระบบสารบรรณและระบบจัดเก็บเอกสาร</button></span><span>ที่มา: วิเคราะห์จาก TOR 2 ฉบับในโฟลเดอร์ข้อ 10 และไฟล์ .md ของสมาคม</span></div></div></div><div class="wrap"><div class="withside" style="padding:28px 0 48px"><nav class="side" aria-label="ส่วนในหน้านี้"><b>ในหน้านี้</b><a href="#บทสรุปผู้บริหาร-ก-10">บทสรุปผู้บริหาร ก-10</a><a href="#1-เอกสารที่ใช้และวิธีเปรียบเทียบ">1. เอกสารที่ใช้และวิธีเปรียบเทียบ</a><a href="#2-เปรียบเทียบเนื้อหาทีละประเด็น">2. เปรียบเทียบเนื้อหาทีละประเด็น</a><a href="#3-เปรียบเทียบราคาและสัดส่วนราคา">3. เปรียบเทียบราคาและสัดส่วนราคา</a><a href="#4-ตารางสรุป-ดีกว่า--น้อยกว่า">4. ตารางสรุป ดีกว่า / น้อยกว่า</a><a href="#5-ผังการเชื่อมโยงของ-ก-10">5. ผังการเชื่อมโยงของ ก-10</a><a href="#6-ข้อเสนอแนะการปรับ-tor-ก-10-รอตรวจ-ยังไม่แก้ไฟล์">6. ข้อเสนอแนะการปรับ TOR ก-10 (รอตรวจ ยังไม่แก้ไฟล์)</a><a href="#แหล่งข้อมูล">แหล่งข้อมูล</a></nav><article class="prose"><section id="ก-10-ระบบสารบัญไฟล์และการเข้าถึงเอกสาร-file-directory-เปรียบเทียบ-tor-ตัวอย่างกับ-tor-ของสมาคม" class="level1">
+
+<section id="บทสรุปผู้บริหาร-ก-10" class="level2">
+<h2>บทสรุปผู้บริหาร ก-10</h2>
+<p>TOR ก-10 เขียนเรื่องการเก็บไฟล์ สิทธิ์ ความถูกต้องของไฟล์ และการไม่ส่งข้อมูลออกภายนอกได้ละเอียดกว่า TOR ตัวอย่างทั้ง 2 ฉบับ ด้วยวงเงิน 500,000 บาท หรือราว 12% ของตัวอย่าง ก.พ. (4,173,000 บาท) แต่มีช่องว่างสำคัญ 1 จุด คือผังหลักกำหนดให้ ก-10 เป็นด่านที่ทุกเส้นทางต้องผ่านก่อนเข้า ก-7 แต่ TOR ยังไม่มีข้อใดให้ทำหน้าที่ด่านนี้</p>
+<ul>
+<li><strong>ราคา:</strong> ก.พ. รวมงานสารบรรณรับ–ส่งหนังสือ การเชื่อมมาตรฐาน e-CMS และการย้ายข้อมูลเดิม ส่วน ก-10 ทำเฉพาะที่เก็บไฟล์ สารบัญ และสิทธิ์ ใช้เครื่องร่วมของ ก-7</li>
+<li><strong>ดีกว่า 10 ประเด็น:</strong> ค่าแฮชทุกไฟล์ ตรวจไวรัสก่อนเก็บ ลิงก์มีอายุและตรวจสิทธิ์ทุกครั้ง ลายน้ำชื่อผู้ดาวน์โหลด บันทึกแก้ไม่ได้ รหัสอ้างอิงไฟล์ให้ระบบอื่นไม่ต้องเก็บซ้ำ และกุญแจเข้ารหัสอยู่กับสมาคม</li>
+<li><strong>น้อยกว่า 7 ประเด็น:</strong> 2 ประเด็นสมาคมตัดออกเอง (งานรับ–ส่งหนังสือตามมาตรฐาน e-CMS และการแปลงภาพเป็นข้อความ) อีก 5 ประเด็นควรแก้ คือ หน้าที่ด่านตามผังหลัก กำหนดเวลาแล้วเสร็จ งวดเงิน มูลค่าผลงาน และการบังคับสาธิต</li>
+<li><strong>ข้อเสนอ:</strong> แก้ TOR 8 จุดตามส่วนที่ 6 จุดที่ 1 (หน้าที่ด่าน) เพิ่มเนื้องาน ควรให้ผู้เสนอแยกราคาส่วนนี้ หน้านี้เป็นฉบับให้ตรวจ ยังไม่ได้แก้ไฟล์ TOR</li>
+</ul>
+</section>
+<section id="1-เอกสารที่ใช้และวิธีเปรียบเทียบ" class="level2">
+<h2>1. เอกสารที่ใช้และวิธีเปรียบเทียบ</h2>
+<p>รายงานนี้เทียบ TOR ก-10 ของสมาคมกับ TOR ตัวอย่าง 2 ฉบับในโฟลเดอร์ "ข้อ 10. ระบบสารบัญไฟล์และการเข้าถึงเอกสาร (FILE DIRECTORY)" และใช้ไฟล์ขั้นตอนการพัฒนาระบบ (.md) วิเคราะห์ราคาและความเป็นไปได้</p>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ชื่อย่อในรายงาน</th>
+<th>เอกสาร</th>
+<th>หน่วยงาน</th>
+<th>วงเงิน (บาท)</th>
+<th>ระยะเวลา</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><button type="button" class="linkish" data-pdf="../%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%9A%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AF-%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%A7%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B9%80-1.pdf" data-title="PDF-1">PDF-1 เปิด PDF</button></td>
+<td>ร่างขอบเขตฯ ประกวดราคาจ้างพัฒนาระบบสารบรรณและระบบจัดเก็บเอกสารอิเล็กทรอนิกส์ ฉบับสแกน 18 หน้า อ่านด้วย OCR และตรวจตัวเลขจากภาพหน้า 5</td>
+<td>สำนักงานคณะกรรมการข้าราชการพลเรือน (ก.พ.) ปีงบ 2562</td>
+<td class="num">4,173,000</td>
+<td>240 วัน</td>
+</tr>
+<tr class="even">
+<td><button type="button" class="linkish" data-pdf="../%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%93%E0%B8%B0..%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%84%E0%B8%A3%E0%B8%B8%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%AD%E0%B8%B4%E0%B9%80%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%97%E0%B8%A3%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B8%AA%E0%B9%8C%20%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%20%E0%B9%91%20%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A.pdf" data-title="PDF-2">PDF-2 เปิด PDF</button></td>
+<td>คุณลักษณะ..ซื้อครุภัณฑ์ระบบงานสารบรรณอิเล็กทรอนิกส์ จำนวน ๑ ระบบ ฉบับสแกน 8 หน้า</td>
+<td>มหาวิทยาลัยเทคโนโลยีราชมงคลกรุงเทพ</td>
+<td>ไม่ระบุในเอกสาร</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>ก-10 ของเรา</td>
+<td>TOR_ระบบสารบัญไฟล์และการเข้าถึงเอกสาร_File_Directory.docx</td>
+<td>สมาคม</td>
+<td class="num">500,000</td>
+<td>ไม่ได้ระบุ</td>
+</tr>
+<tr class="even">
+<td>.md</td>
+<td>ขั้นตอนการพัฒนาระบบ_File_Directory.md (สถาปัตยกรรม การตรวจสิทธิ์ API ชุดทดสอบ)</td>
+<td>สมาคม</td>
+<td>ใช้วิเคราะห์</td>
+<td>ประมาณ 4 เดือน</td>
+</tr>
+</tbody>
+</table></div>
+<p>เกณฑ์ตัดสินในแต่ละประเด็น</p>
+<ul>
+<li><strong>ดีกว่า:</strong> TOR ของเรากำหนดได้ชัดกว่า ตรวจรับได้ง่ายกว่า หรือคุ้มครองสมาคมได้มากกว่า</li>
+<li><strong>เท่ากัน:</strong> กำหนดในระดับใกล้เคียงกัน</li>
+<li><strong>น้อยกว่า:</strong> ตัวอย่างกำหนดไว้ แต่ของเราไม่มีหรือหลวมกว่า แยกเป็น "ตั้งใจตัดออก" กับ "ควรเพิ่ม"</li>
+</ul>
+<p>PDF-1 เป็นต้นแบบที่ไฟล์ .md ใช้อ้างอิง (โครงสร้าง 4 ระดับ การสืบค้น ความปลอดภัย) PDF-2 เป็นการซื้อโปรแกรมพร้อมเครื่องโน้ตบุ๊ก 2-in-1 และเครื่องสแกน 21 เครื่อง จึงเทียบได้เฉพาะคุณลักษณะโปรแกรม</p>
+</section>
+<section id="2-เปรียบเทียบเนื้อหาทีละประเด็น" class="level2">
+<h2>2. เปรียบเทียบเนื้อหาทีละประเด็น</h2>
+<section id="21-การจัดเก็บและสืบค้น" class="level3">
+<h3>2.1 การจัดเก็บและสืบค้น</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ประเด็น</th>
+<th>PDF-1 ก.พ.</th>
+<th>PDF-2 มทร.กรุงเทพ</th>
+<th>ก-10 ของเรา</th>
+<th>ผล</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>โครงสร้างจัดเก็บ</td>
+<td>ตู้ ลิ้นชัก แฟ้ม</td>
+<td>แฟ้มตามหน่วยงาน</td>
+<td>4 ระดับ ส่วนกลาง ฝ่าย/จังหวัด บุคคล + โควตา (6.2.3)</td>
+<td><span class="tag same">เท่ากัน</span></td>
+</tr>
+<tr class="even">
+<td>ชนิดไฟล์</td>
+<td>เอกสารสำนักงาน PDF ภาพ</td>
+<td>—</td>
+<td>+ เสียงและวิดีโอ + กำหนดสกุลที่อนุญาต (6.2.4 (2)–(3))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ตรวจไวรัส</td>
+<td>—</td>
+<td>—</td>
+<td>ก่อนจัดเก็บทุกไฟล์ (6.2.4 (3))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>ค่าแฮชทุกไฟล์</td>
+<td>—</td>
+<td>—</td>
+<td>ตรวจการเปลี่ยนแปลงและไฟล์ซ้ำ (6.2.4 (6))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>เวอร์ชันและถังขยะ</td>
+<td>เก็บเวอร์ชัน</td>
+<td>—</td>
+<td>ย้อนเวอร์ชัน + กู้คืนใน [30] วัน + อายุการจัดเก็บ (6.2.5)</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>สืบค้นเนื้อหา</td>
+<td>ค้นจากเนื้อหา</td>
+<td>ค้นตามทะเบียนหนังสือ</td>
+<td>ค้นเนื้อหาไทย-อังกฤษ เฉพาะเอกสารที่มีสิทธิ์ (6.2.6)</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>แปลงภาพเป็นข้อความ</td>
+<td>—</td>
+<td>—</td>
+<td>ไม่ทำ (ไฟล์ .md)</td>
+<td><span class="tag cut">ตั้งใจตัดออก (อยู่ใน ก-1)</span></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="22-สิทธิ์และความปลอดภัย" class="level3">
+<h3>2.2 สิทธิ์และความปลอดภัย</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ประเด็น</th>
+<th>PDF-1 ก.พ.</th>
+<th>PDF-2 มทร.กรุงเทพ</th>
+<th>ก-10 ของเรา</th>
+<th>ผล</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ระดับสิทธิ์</td>
+<td>ตามหน่วยงาน</td>
+<td>หลายบทบาทต่อผู้ใช้</td>
+<td>สมาคม ฝ่าย จังหวัด บุคคล + ชั้นความลับ + ขอสิทธิ์ (6.2.2)</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>ดาวน์โหลด</td>
+<td>—</td>
+<td>—</td>
+<td>ขออนุญาตก่อน + ลายน้ำชื่อผู้ดาวน์โหลด (6.2.2 (6))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ลิงก์เข้าถึง</td>
+<td>—</td>
+<td>—</td>
+<td>มีอายุ ตรวจสิทธิ์ทุกครั้ง ไม่มีลิงก์สาธารณะถาวร (6.2.7 (4), 6.2.12 (3))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>บันทึกการใช้งาน</td>
+<td>บันทึกการใช้งาน</td>
+<td>บันทึกประวัติการทำงาน</td>
+<td>แก้ไม่ได้แม้ผู้ดูแล ตรวจพบการแก้ (6.2.9 (2))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ที่ติดตั้ง</td>
+<td>ระบบของหน่วยงาน</td>
+<td>คลาวด์กลางภาครัฐ หรือเซิร์ฟเวอร์ของมหาวิทยาลัย</td>
+<td>เครื่องของสมาคม รวมการแปลงไฟล์ ค้นหา ตรวจไวรัส (6.2.12 (1))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>กุญแจเข้ารหัส</td>
+<td>—</td>
+<td>—</td>
+<td>อยู่ในความครอบครองของสมาคม (6.2.12 (2))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="23-การเชื่อมกับระบบอื่น" class="level3">
+<h3>2.3 การเชื่อมกับระบบอื่น</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ประเด็น</th>
+<th>PDF-1 ก.พ.</th>
+<th>PDF-2 มทร.กรุงเทพ</th>
+<th>ก-10 ของเรา</th>
+<th>ผล</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>รับ–ส่งหนังสือตามมาตรฐาน</td>
+<td>e-CMS 2.0 / TH e-GIF</td>
+<td>ออกเลขหนังสือ</td>
+<td>ไม่ทำ (อยู่ใน ก-1)</td>
+<td><span class="tag cut">ตั้งใจตัดออก</span></td>
+</tr>
+<tr class="even">
+<td>API ให้ระบบอื่น</td>
+<td>Web Service</td>
+<td>—</td>
+<td>รหัสอ้างอิงไฟล์ ระบบอื่นไม่เก็บซ้ำ + แจ้งเหตุการณ์ (6.2.10)</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>คำอธิบายเอกสารกลาง</td>
+<td>—</td>
+<td>—</td>
+<td>มาตรฐานกลางที่ทุกระบบใช้ร่วม (6.2.10 (4))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>หน้าที่ด่านก่อนเข้า ก-7</td>
+<td>—</td>
+<td>—</td>
+<td>ไม่มีใน TOR</td>
+<td><span class="tag less">น้อยกว่า ต้องเพิ่ม (ผังหลัก)</span></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="24-เงื่อนไขสัญญาและการคุมงาน" class="level3">
+<h3>2.4 เงื่อนไขสัญญาและการคุมงาน</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ประเด็น</th>
+<th>PDF-1 ก.พ.</th>
+<th>PDF-2 มทร.กรุงเทพ</th>
+<th>ก-10 ของเรา</th>
+<th>ผล</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ระยะเวลาแล้วเสร็จ</td>
+<td>240 วัน 5 งวด</td>
+<td>—</td>
+<td>ไม่ได้ระบุ (ข้อ 8)</td>
+<td><span class="tag less">น้อยกว่า ต้องเพิ่ม</span></td>
+</tr>
+<tr class="even">
+<td>เกณฑ์คัดเลือก</td>
+<td>ราคารวม</td>
+<td>เกณฑ์ราคา</td>
+<td>เฉพาะเจาะจง</td>
+<td><span class="tag same">เท่ากัน</span></td>
+</tr>
+<tr class="odd">
+<td>สาธิต</td>
+<td>นำเสนอและสาธิตในงวด 3</td>
+<td>—</td>
+<td>ไม่มี</td>
+<td><span class="tag less">น้อยกว่า</span></td>
+</tr>
+<tr class="even">
+<td>ผลงานอ้างอิง</td>
+<td>ไม่ต่ำกว่า 2,000,000 บาท</td>
+<td>—</td>
+<td>ไม่กำหนดมูลค่า (5.5)</td>
+<td><span class="tag less">น้อยกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>งวดเงิน</td>
+<td>5 งวด 10/20/30/30/10</td>
+<td>—</td>
+<td>2 งวด [40]/[60]</td>
+<td><span class="tag less">น้อยกว่า</span></td>
+</tr>
+<tr class="even">
+<td>ค่าปรับ</td>
+<td>0.10% ของราคาค่าจ้าง</td>
+<td>—</td>
+<td>0.10% ของงวดที่ล่าช้า (10.1)</td>
+<td><span class="tag same">เท่ากัน</span></td>
+</tr>
+<tr class="odd">
+<td>อบรมและเครื่องมือ</td>
+<td>อบรม + ผู้ชำนาญการประจำ</td>
+<td>อบรมผู้บริหาร ณ ที่ทำงาน + เครื่องสแกน 21 เครื่อง</td>
+<td>อบรม 2 หลักสูตร (6.7)</td>
+<td><span class="tag same">เท่ากัน</span></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</section>
+<section id="3-เปรียบเทียบราคาและสัดส่วนราคา" class="level2">
+<h2>3. เปรียบเทียบราคาและสัดส่วนราคา</h2>
+<p>ก-10 ใช้เงินราว 12% ของ PDF-1 เพราะไม่รวมงานสารบรรณ การเชื่อมมาตรฐานรัฐ และการย้ายข้อมูลเดิม PDF-2 ไม่ระบุวงเงินในเอกสาร จึงไม่นำมาเทียบราคา</p>
+<section id="31-ราคารวมและสิ่งที่รวมอยู่ในราคา" class="level3">
+<h3>3.1 ราคารวมและสิ่งที่รวมอยู่ในราคา</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>รายการ</th>
+<th>PDF-1 ก.พ.</th>
+<th>ก-10 ของเรา</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>วงเงินรวม (บาท)</td>
+<td class="num">4,173,000</td>
+<td class="num">500,000</td>
+</tr>
+<tr class="even">
+<td>งานสารบรรณรับ–ส่ง ออกเลข</td>
+<td>รวม</td>
+<td>ไม่รวม (ก-1)</td>
+</tr>
+<tr class="odd">
+<td>ย้ายข้อมูลระบบเดิม</td>
+<td>รวม</td>
+<td>ไม่รวม</td>
+</tr>
+<tr class="even">
+<td>ที่เก็บไฟล์ ค้นหา ตรวจไวรัส แสดงตัวอย่าง</td>
+<td>รวม</td>
+<td>รวม (ติดตั้งในเครื่องสมาคม)</td>
+</tr>
+<tr class="odd">
+<td>เครื่องแม่ข่าย</td>
+<td>ของหน่วยงาน</td>
+<td>เครื่องร่วมของ ก-7</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="32-สัดส่วนการจ่ายเงิน" class="level3">
+<h3>3.2 สัดส่วนการจ่ายเงิน</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>งวด</th>
+<th>PDF-1 ก.พ.</th>
+<th>ก-10 ของเรา</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>แผนงาน</td>
+<td>งวด 1 = 10% (60 วัน)</td>
+<td>งวด 1 = [40]% (200,000) แผน + ออกแบบ + ต้นแบบ</td>
+</tr>
+<tr class="even">
+<td>ออกแบบ พัฒนา</td>
+<td>งวด 2–4 = 80% (90–210 วัน)</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>ส่งมอบ ผู้ชำนาญการ</td>
+<td>งวด 5 = 10% (240 วัน)</td>
+<td>งวด 2 = [60]% (300,000)</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="33-สัดส่วนราคาของ-ก-10-แยกตามเนื้องาน-ประมาณการจากไฟล์-md" class="level3">
+<h3>3.3 สัดส่วนราคาของ ก-10 แยกตามเนื้องาน (ประมาณการจากไฟล์ .md)</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>เนื้องาน (ข้อใน TOR)</th>
+<th>งานหลักจากไฟล์ .md</th>
+<th>สัดส่วน</th>
+<th>ประมาณการ (บาท)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ศึกษาและออกแบบ (6.3 ระยะ 1–2)</td>
+<td>ประเภทเอกสาร ชั้นความลับ คำอธิบายเอกสารกลาง</td>
+<td>12%</td>
+<td class="num">60,000</td>
+</tr>
+<tr class="even">
+<td>โครงสร้าง นำเข้า เวอร์ชัน (6.2.3–6.2.5)</td>
+<td>ที่เก็บไฟล์เข้ารหัส ตรวจไวรัส ค่าแฮช แสดงตัวอย่าง</td>
+<td>25%</td>
+<td class="num">125,000</td>
+</tr>
+<tr class="odd">
+<td>สิทธิ์และการแบ่งปัน (6.2.2, 6.2.7)</td>
+<td>สิทธิ์สืบทอด ขอสิทธิ์ ลายน้ำ ลิงก์มีอายุ</td>
+<td>18%</td>
+<td class="num">90,000</td>
+</tr>
+<tr class="even">
+<td>สืบค้น (6.2.6)</td>
+<td>ค้นเนื้อหาไทย กรองตามสิทธิ์</td>
+<td>12%</td>
+<td class="num">60,000</td>
+</tr>
+<tr class="odd">
+<td>API และเหตุการณ์ (6.2.10)</td>
+<td>รหัสอ้างอิงไฟล์ ลิงก์ชั่วคราว แจ้งเหตุการณ์</td>
+<td>13%</td>
+<td class="num">65,000</td>
+</tr>
+<tr class="even">
+<td>ภาพรวม รายงาน บันทึก สำรอง (6.2.8–6.2.9)</td>
+<td>บันทึกเชื่อมค่าแฮช สำรองและเรียกคืน</td>
+<td>10%</td>
+<td class="num">50,000</td>
+</tr>
+<tr class="odd">
+<td>ทดสอบ ติดตั้ง อบรม (6.6–6.7)</td>
+<td>10 กรณีตรวจรับ อบรม 2 หลักสูตร</td>
+<td>10%</td>
+<td class="num">50,000</td>
+</tr>
+<tr class="even">
+<td>รวม</td>
+<td></td>
+<td>100%</td>
+<td class="num">500,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>ข้อสังเกต: งานหน้าที่ด่านตามผังหลัก (ส่วนที่ 6 ข้อ 1) ยังไม่อยู่ในตารางนี้ ถ้าเพิ่มเข้า TOR ควรให้ผู้เสนอแยกราคา หรือพิจารณาวงเงินใหม่ [ ]</p>
+</section>
+</section>
+<section id="4-ตารางสรุป-ดีกว่า--น้อยกว่า" class="level2">
+<h2>4. ตารางสรุป ดีกว่า / น้อยกว่า</h2>
+<p>TOR ก-10 ดีกว่าตัวอย่าง 10 ประเด็น น้อยกว่า 7 ประเด็น ในจำนวนนี้ 2 ประเด็นสมาคมตั้งใจตัดออก อีก 5 ประเด็นควรแก้ก่อนประกาศ</p>
+<section id="41-ประเด็นที่-ก-10-ดีกว่า" class="level3">
+<h3>4.1 ประเด็นที่ ก-10 ดีกว่า</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>ประเด็น</th>
+<th>ดีกว่าอย่างไร</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>ค่าแฮชทุกไฟล์</td>
+<td>แก้ไฟล์บนที่เก็บโดยตรงแล้วตรวจพบ</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>ตรวจไวรัสก่อนเก็บ</td>
+<td>ไฟล์ไม่ผ่านถูกกักไว้</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>ลิงก์มีอายุ</td>
+<td>ไม่มีลิงก์สาธารณะถาวร ตรวจสิทธิ์ทุกครั้ง</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>ลายน้ำชื่อผู้ดาวน์โหลด</td>
+<td>สืบย้อนได้ถ้าเอกสารรั่ว</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>ขอสิทธิ์ผ่านระบบ</td>
+<td>ไม่ต้องส่งไฟล์กันนอกระบบ</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>บันทึกแก้ไม่ได้</td>
+<td>แม้ผู้ดูแลก็แก้ไม่ได้</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>รหัสอ้างอิงไฟล์</td>
+<td>ระบบอื่นไม่ต้องเก็บไฟล์ซ้ำ</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>คำอธิบายเอกสารกลาง</td>
+<td>ทุกระบบใช้คำอธิบายชุดเดียว</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>ไม่ส่งข้อมูลออกภายนอก</td>
+<td>แปลงไฟล์ ค้นหา ตรวจไวรัส อยู่ในเครื่องสมาคม</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>กุญแจเข้ารหัสอยู่กับสมาคม</td>
+<td>ผู้รับจ้างถอดรหัสไม่ได้เอง</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="42-ประเด็นที่-ก-10-น้อยกว่า" class="level3">
+<h3>4.2 ประเด็นที่ ก-10 น้อยกว่า</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>ประเด็น</th>
+<th>ตัวอย่างกำหนด</th>
+<th>ประเภท</th>
+<th>ข้อเสนอ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>รับ–ส่งหนังสือตามมาตรฐาน e-CMS</td>
+<td>PDF-1</td>
+<td><span class="tag cut">ตั้งใจตัดออก</span></td>
+<td>คงไว้ อยู่ใน ก-1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>แปลงภาพเป็นข้อความ</td>
+<td>—</td>
+<td><span class="tag cut">ตั้งใจตัดออก</span></td>
+<td>คงไว้ ใช้ผลจาก ก-1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>หน้าที่ด่านก่อนเข้า ก-7</td>
+<td>ผังหลักของสมาคม</td>
+<td>ควรเพิ่ม</td>
+<td>เพิ่มข้อ 6.2.13</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>กำหนดเวลาแล้วเสร็จ</td>
+<td>PDF-1 240 วัน</td>
+<td>ควรเพิ่ม</td>
+<td>[150] วัน</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>งวดเงิน</td>
+<td>PDF-1 5 งวด งวดแรก 10%</td>
+<td>ควรเพิ่ม</td>
+<td>3 งวด [20]/[45]/[35]</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>มูลค่าผลงาน</td>
+<td>PDF-1 ≥ 2,000,000 บาท</td>
+<td>ควรเพิ่ม</td>
+<td>≥ [300,000] บาท</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>สาธิต</td>
+<td>PDF-1 สาธิตในงวด 3</td>
+<td>ควรเพิ่ม</td>
+<td>สาธิตตอนคัดเลือก</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</section>
+<section id="5-ผังการเชื่อมโยงของ-ก-10" class="level2">
+<h2>5. ผังการเชื่อมโยงของ ก-10</h2>
+<figure class="sheet"><div class="scroll"><svg viewBox="0 0 1200 586" xmlns="http://www.w3.org/2000/svg" role="img" style="min-width:980px"><title>ก-10 มี 2 บทบาทในผังหลัก</title><defs><marker id="ma" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#475569"/></marker><marker id="mh" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1e3a8a"/></marker><marker id="mr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#dc2626"/></marker><marker id="mt" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#0d9488"/></marker></defs><rect width="1200" height="586" fill="#ffffff"/><rect x="8" y="18" width="1184" height="560" rx="10" fill="rgba(220,38,38,.02)" stroke="#dc2626" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="4,4"/><rect x="24" y="10" width="300" height="17" fill="#ffffff"/><text x="174" y="23" fill="#dc2626" font-size="12.5" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-11 · ป้องกัน · สำรอง · กู้คืน ครอบทุกระบบ</text><rect x="20" y="44" width="200" height="470" rx="8" fill="rgba(15,23,42,.02)" stroke="#2563eb" stroke-opacity=".45" stroke-width="1"/><rect x="32" y="35" width="125.0" height="17" rx="2" fill="#ffffff"/><text x="94.5" y="48" fill="#2563eb" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ส่งคำขอเข้า ก-7</text><rect x="34" y="64" width="172" height="70" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="42" y="72" width="37" height="17" rx="2" fill="none" stroke="#2563eb" stroke-opacity=".6" stroke-width=".8"/><text x="60.5" y="85" fill="#2563eb" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-8</text><text x="120.0" y="108" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">LINE OA เจ้าหน้าที่</text><text x="120.0" y="126" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ธุรกรรม</text><path d="M 206,99 H 326" fill="none" stroke="#1e3a8a" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#mh)"/><rect x="34" y="152" width="172" height="70" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="42" y="160" width="37" height="17" rx="2" fill="none" stroke="#2563eb" stroke-opacity=".6" stroke-width=".8"/><text x="60.5" y="173" fill="#2563eb" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-4</text><text x="120.0" y="196" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ศูนย์บริการ</text><text x="120.0" y="214" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">สอบถาม</text><path d="M 206,187 H 326" fill="none" stroke="#1e3a8a" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#mh)"/><rect x="34" y="240" width="172" height="70" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="42" y="248" width="37" height="17" rx="2" fill="none" stroke="#2563eb" stroke-opacity=".6" stroke-width=".8"/><text x="60.5" y="261" fill="#2563eb" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-9</text><text x="120.0" y="284" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">LINE OA ประธาน</text><text x="120.0" y="302" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ผ่าน ก-3</text><rect x="34" y="328" width="172" height="70" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="42" y="336" width="37" height="17" rx="2" fill="none" stroke="#0d9488" stroke-opacity=".6" stroke-width=".8"/><text x="60.5" y="349" fill="#0d9488" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-3</text><text x="120.0" y="372" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ปัญญาประดิษฐ์</text><text x="120.0" y="390" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ขอตัวเลขสรุป</text><path d="M 206,363 H 326" fill="none" stroke="#1e3a8a" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#mh)"/><rect x="34" y="416" width="172" height="70" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/><rect x="42" y="424" width="37" height="17" rx="2" fill="none" stroke="#7c3aed" stroke-opacity=".6" stroke-width=".8"/><text x="60.5" y="437" fill="#7c3aed" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-5</text><text x="120.0" y="460" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ยืนยันตัวตน</text><text x="120.0" y="478" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">รหัสใช้ครั้งเดียว</text><path d="M 206,451 H 326" fill="none" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#mr)"/><path d="M 120,310 V 330" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#ma)"/><rect x="197.8" y="38" width="132.4" height="17" rx="2" fill="#ffffff"/><text x="264.0" y="51" fill="#dc2626" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">บทบาท 2 (ข้อเสนอ)</text><rect x="330" y="60" width="300" height="440" rx="6" fill="#eef2fb" stroke="#1e3a8a" stroke-width="1.6"/><rect x="338" y="68" width="46" height="17" rx="2" fill="none" stroke="#1e3a8a" stroke-opacity=".6" stroke-width=".8"/><text x="361.0" y="81" fill="#1e3a8a" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-10</text><text x="480.0" y="225.0" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">สารบัญไฟล์และด่าน</text><text x="480.0" y="243.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">บทบาท 1 ที่เก็บไฟล์ (มีใน TOR)</text><text x="480.0" y="260.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">· ตู้ ลิ้นชัก แฟ้ม แฟ้มย่อย</text><text x="480.0" y="277.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">· สิทธิ์ ชั้นความลับ ลายน้ำ</text><text x="480.0" y="294.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">· ค่าแฮช เวอร์ชัน อายุการเก็บ</text><text x="480.0" y="311.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">บทบาท 2 ด่านก่อน ก-7 (ยังไม่มี)</text><text x="480.0" y="328.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">· ตรวจกุญแจ + ผู้ใช้ + รหัสจาก ก-5</text><text x="480.0" y="345.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">· บันทึกทุกคำขอ</text><path d="M 630,180 H 696" fill="none" stroke="#1e3a8a" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#mh)"/><rect x="636.4" y="156" width="53.2" height="17" rx="2" fill="#ffffff"/><text x="663.0" y="169" fill="#1e3a8a" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ส่งต่อ</text><rect x="700" y="60" width="180" height="240" rx="6" fill="#eef2fb" stroke="#1e3a8a" stroke-width="1.6"/><rect x="708" y="68" width="37" height="17" rx="2" fill="none" stroke="#1e3a8a" stroke-opacity=".6" stroke-width=".8"/><text x="726.5" y="81" fill="#1e3a8a" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-7</text><text x="790.0" y="170.0" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ศูนย์กลาง</text><text x="790.0" y="188.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ทะเบียนสมาชิก</text><text x="790.0" y="205.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">API กลาง</text><rect x="1000" y="60" width="176" height="72" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="1008" y="68" width="37" height="17" rx="2" fill="none" stroke="#0d9488" stroke-opacity=".6" stroke-width=".8"/><text x="1026.5" y="81" fill="#0d9488" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-1</text><text x="1088.0" y="104" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">เอกสารดิจิทัล</text><text x="1088.0" y="122" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ฝากไฟล์หนังสือ</text><rect x="1000" y="156" width="176" height="72" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="1008" y="164" width="37" height="17" rx="2" fill="none" stroke="#0d9488" stroke-opacity=".6" stroke-width=".8"/><text x="1026.5" y="177" fill="#0d9488" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-2</text><text x="1088.0" y="200" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ลงนาม</text><text x="1088.0" y="218" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ฝากฉบับลงนาม</text><rect x="1000" y="252" width="176" height="72" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="1008" y="260" width="37" height="17" rx="2" fill="none" stroke="#0d9488" stroke-opacity=".6" stroke-width=".8"/><text x="1026.5" y="273" fill="#0d9488" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-6</text><text x="1088.0" y="296" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ติดตามสถานะ</text><text x="1088.0" y="314" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">แนบไฟล์คำขอ</text><rect x="988" y="44" width="200" height="316" rx="8" fill="rgba(15,23,42,.02)" stroke="#64748b" stroke-opacity=".45" stroke-width="1"/><rect x="1000" y="35" width="117.60000000000001" height="17" rx="2" fill="#ffffff"/><text x="1058.8" y="48" fill="#64748b" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ระบบงานฝากไฟล์</text><path d="M 880,180 H 984" fill="none" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#mh)"/><path d="M 996,96 H 950 V 400 H 634" fill="none" stroke="#0d9488" stroke-width="1.3" marker-end="url(#mt)"/><path d="M 996,192 H 950" fill="none" stroke="#0d9488" stroke-width="1.3" marker-end="url(#mt)"/><path d="M 996,288 H 950" fill="none" stroke="#0d9488" stroke-width="1.3" marker-end="url(#mt)"/><rect x="651.8" y="388" width="276.40000000000003" height="17" rx="2" fill="#ffffff"/><text x="790.0" y="401" fill="#0d9488" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">บทบาท 1: ฝากไฟล์ → ได้รหัสอ้างอิงไฟล์</text><path d="M 634,450 H 990" fill="none" stroke="#0d9488" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#mt)"/><rect x="675.4" y="438" width="269.2" height="17" rx="2" fill="#ffffff"/><text x="810.0" y="451" fill="#0d9488" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ลิงก์มีอายุ (LINE/อีเมล ส่งแค่ลิงก์)</text><text x="600" y="546" fill="#64748b" font-size="13" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">เส้นประแดง/น้ำเงินด้านซ้าย = บทบาทด่านตามผังหลักที่เสนอให้เพิ่มใน TOR ข้อ 6.2.13</text></svg></div><figcaption>ผังการเชื่อมโยงของ ก-10 ตามผังหลัก: ช่องทางผู้ใช้และ AI ผ่าน ก-10 และ ก-7 ก่อนถึง ก-10</figcaption></figure>
+<p>ในผังหลัก ก-10 มี 2 บทบาท บทบาทแรกเป็นที่เก็บไฟล์ที่ระบบอื่นฝากผ่าน API บทบาทที่สองเป็นด่านเดียวที่ทุกเส้นทางต้องผ่านก่อนเข้า ก-7 ทั้งจากช่องทาง ก-4 ก-8 ก-9 จาก ก-3 และจาก ก-5 บทบาทที่สองนี้ยังไม่อยู่ใน TOR</p>
+</section>
+<section id="6-ข้อเสนอแนะการปรับ-tor-ก-10-รอตรวจ-ยังไม่แก้ไฟล์" class="level2">
+<h2>6. ข้อเสนอแนะการปรับ TOR ก-10 (รอตรวจ ยังไม่แก้ไฟล์)</h2>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>ข้อใน TOR</th>
+<th>ปรับเป็น</th>
+<th>มาจาก</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>6.2.13 (เพิ่ม)</td>
+<td>ระบบต้องเป็นจุดผ่านเดียวของคำขอจากระบบช่องทาง ระบบปัญญาประดิษฐ์ และระบบยืนยันตัวตน ก่อนส่งต่อไปยังระบบศูนย์กลางการสื่อสาร โดยตรวจกุญแจของระบบต้นทาง สิทธิ์ของผู้ใช้ปลายทาง รหัสใช้ครั้งเดียวจากระบบยืนยันตัวตน (สำหรับข้อมูลรายบุคคล) และบันทึกทุกคำขอ</td>
+<td>ผังหลัก vhv-master-flow</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>6.6.2 (เพิ่ม)</td>
+<td>กรณีทดสอบ (11): คำขอข้อมูลรายบุคคลที่ไม่มีรหัสจากระบบยืนยันตัวตน หรือรหัสหมดอายุ/ใช้ซ้ำ ต้องถูกปฏิเสธ และ (12) ระบบช่องทางเรียกศูนย์กลางตรงโดยไม่ผ่านระบบนี้ต้องเรียกไม่ได้</td>
+<td>ผังหลัก</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>6.2.10 (5)</td>
+<td>ระบุว่าข้อมูลโครงสร้างองค์กรและผู้ใช้งานดึงจากระบบศูนย์กลางการสื่อสาร และเข้าระบบครั้งเดียวผ่านระบบเดียวกัน</td>
+<td>ไฟล์ .md ของ ก-7</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>8</td>
+<td>เพิ่มกำหนดแล้วเสร็จภายใน [150] วัน และวันส่งมอบรายงวด</td>
+<td>PDF-1 240 วัน · ไฟล์ .md 4 เดือน</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>8–9</td>
+<td>3 งวด [20]/[45]/[35]</td>
+<td>PDF-1</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>5.5</td>
+<td>ผลงานไม่น้อยกว่า [300,000] บาทต่อสัญญา</td>
+<td>PDF-1</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>7.2</td>
+<td>ผู้ยื่นข้อเสนอต้องสาธิตการนำเข้าไฟล์ ค้นเนื้อหาภาษาไทย และการปฏิเสธผู้ไม่มีสิทธิ์</td>
+<td>PDF-1</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>3 / 6.1</td>
+<td>ถ้าเพิ่มข้อ 1 ให้ผู้เสนอแยกราคาส่วนด่าน และพิจารณาวงเงินใหม่ [ ]</td>
+<td>ส่วนที่ 3.3</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="แหล่งข้อมูล" class="level2">
+<h2>แหล่งข้อมูล</h2>
+<ul>
+<li>ร่างขอบเขตฯ ประกวดราคาจ้างพัฒนาระบบสารบรรณและระบบจัดเก็บเอกสารอิเล็กทรอนิกส์ (สำนักงาน ก.พ., 18 หน้า ฉบับสแกน อ่านด้วย OCR และตรวจตัวเลขจากภาพหน้า 5)</li>
+<li>คุณลักษณะ..ซื้อครุภัณฑ์ระบบงานสารบรรณอิเล็กทรอนิกส์ จำนวน ๑ ระบบ (มทร.กรุงเทพ, 8 หน้า ฉบับสแกน)</li>
+<li>TOR_ระบบสารบัญไฟล์และการเข้าถึงเอกสาร_File_Directory.docx และ ขั้นตอนการพัฒนาระบบ_File_Directory.md (ของสมาคม)</li>
+</ul>
+</section>
+</section>
+</article></div></div></main>
+<footer class="foot"><div class="wrap"><span>ก-10 ระบบสารบัญไฟล์และการเข้าถึงเอกสาร (File Directory) · ปรับล่าสุด 1 ธ.ค. 2569</span><span>ไฟล์ทั้งหมดอยู่ในเครื่องของสมาคม ไม่ต้องต่ออินเทอร์เน็ต</span></div></footer>
+<script>window.SITE={docs:[{"title": "TOR ก-10 ฉบับ Word ปัจจุบัน", "sub": "ยังไม่แก้ตามข้อเสนอ", "href": "../TOR_%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3_File_Directory.docx", "type": "docx"}, {"title": "TOR ก-10 ฉบับ PDF", "sub": "สร้างจากไฟล์ Word ปัจจุบัน สำหรับอ่านและพิมพ์", "href": "files/TOR_k10.pdf", "type": "pdf"}, {"title": "PDF-1 ร่างขอบเขตฯ ก.พ. ระบบสารบรรณและจัดเก็บเอกสาร", "sub": "ตัวอย่างหน่วยงานอื่น · 4,173,000 บาท · ฉบับสแกน 18 หน้า", "href": "../%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%9A%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AF-%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%AD%E0%B8%81%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%A7%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B9%80-1.pdf", "type": "pdf"}, {"title": "PDF-2 คุณลักษณะ มทร.กรุงเทพ ระบบงานสารบรรณ", "sub": "ตัวอย่างหน่วยงานอื่น · ไม่ระบุวงเงิน · ฉบับสแกน 8 หน้า", "href": "../%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%93%E0%B8%B0..%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%84%E0%B8%A3%E0%B8%B8%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A3%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%93%E0%B8%AD%E0%B8%B4%E0%B9%80%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%97%E0%B8%A3%E0%B8%AD%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B8%AA%E0%B9%8C%20%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99%20%E0%B9%91%20%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A.pdf", "type": "pdf"}, {"title": "ขั้นตอนการพัฒนาระบบ File Directory (.md)", "sub": "สถาปัตยกรรม การตรวจสิทธิ์ API ชุดทดสอบ", "href": "../%E0%B8%82%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A_File_Directory.md", "type": "md"}]};</script>
+<script src="assets/js/site.js"></script>
+</body></html>

@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>เปรียบเทียบ TOR · ก-6</title><link rel="stylesheet" href="assets/css/site.css"><link rel="stylesheet" href="assets/css/pages.css"></head>
+<body><a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><span class="code">ก-6</span><span><b>ระบบติดตามสถานะการดำเนินงาน (VHV Tracking)</b><small>สมาคมฌาปนกิจสงเคราะห์ อสม. · TOR 11 โครงการ</small></span></a>
+<nav class="nav" aria-label="หน้าในโครงการ"><a href="index.html"><span>ภาพรวม</span></a><a href="flow.html"><span>Flow และหน้าเว็บ</span></a><a href="compare.html" aria-current=page><span>เปรียบเทียบ TOR</span></a><a href="tor.html"><span>TOR ฉบับจริง</span></a><button type="button" class="pdfbtn" data-open-docs><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span>เอกสาร PDF</span></button></nav></div></header>
+<main id="main"><div class="head"><div class="wrap"><div class="crumb">TOR 11 โครงการ › ก-6 › เปรียบเทียบ TOR</div><h1>ก-6 ระบบติดตามสถานะการดำเนินงาน: เปรียบเทียบ TOR ตัวอย่างกับ TOR ของสมาคม</h1><p class="lead">TOR ก-6 เขียนเรื่องเส้นทางงาน กำหนดเวลา และการยกระดับได้ละเอียดกว่าตัวอย่างมาก ด้วยเงินราว 6% แต่ยังไม่มีกำหนดเวลาแล้วเสร็จ และมี 2 จุดที่ขัดผังหลัก</p><div class="meta"><span>เทียบกับ</span><span><button type="button" class="linkish" data-pdf="../20240613-154420-%28tor%29.pdf" data-title="PDF-1 กปภ. ระบบจัดการเอกสาร (DMS) และระบบสืบค้นอัจฉริยะ">PDF-1 กปภ. ระบบจัดการเอกสาร (DMS) และระบบสืบค้นอัจฉริยะ</button></span><span>ที่มา: วิเคราะห์จาก TOR ตัวอย่างในโฟลเดอร์ข้อ 6 และไฟล์ .md ของสมาคม</span></div></div></div><div class="wrap"><div class="withside" style="padding:28px 0 48px"><nav class="side" aria-label="ส่วนในหน้านี้"><b>ในหน้านี้</b><a href="#บทสรุปผู้บริหาร-ก-6">บทสรุปผู้บริหาร ก-6</a><a href="#1-เอกสารที่ใช้และวิธีเปรียบเทียบ">1. เอกสารที่ใช้และวิธีเปรียบเทียบ</a><a href="#2-เปรียบเทียบเนื้อหาทีละประเด็น">2. เปรียบเทียบเนื้อหาทีละประเด็น</a><a href="#3-เปรียบเทียบราคาและสัดส่วนราคา">3. เปรียบเทียบราคาและสัดส่วนราคา</a><a href="#4-ตารางสรุป-ดีกว่า--น้อยกว่า">4. ตารางสรุป ดีกว่า / น้อยกว่า</a><a href="#5-ผังการเชื่อมโยงของ-ก-6">5. ผังการเชื่อมโยงของ ก-6</a><a href="#6-ข้อเสนอแนะการปรับ-tor-ก-6-รอตรวจ-ยังไม่แก้ไฟล์">6. ข้อเสนอแนะการปรับ TOR ก-6 (รอตรวจ ยังไม่แก้ไฟล์)</a><a href="#แหล่งข้อมูล">แหล่งข้อมูล</a></nav><article class="prose"><section id="ก-6-ระบบติดตามสถานะการดำเนินงาน-vhv-tracking-เปรียบเทียบ-tor-ตัวอย่างกับ-tor-ของสมาคม" class="level1">
+
+<section id="บทสรุปผู้บริหาร-ก-6" class="level2">
+<h2>บทสรุปผู้บริหาร ก-6</h2>
+<p>TOR ก-6 เขียนเรื่องเส้นทางงาน กำหนดเวลา การยกระดับ และการติดตามสถานะได้ละเอียดกว่า TOR ตัวอย่างมาก ด้วยวงเงิน 600,000 บาท หรือราว 6% ของตัวอย่าง (9,818,611 บาท) แต่ตัวอย่างเป็นระบบจัดการเอกสารพร้อมระบบสืบค้น ไม่ใช่ระบบติดตามงานโดยตรง จึงเทียบได้เฉพาะประเด็นที่ใช้ร่วมกัน ส่วนที่ ก-6 ยังหลวมกว่าคือกำหนดเวลา งวดเงิน มูลค่าผลงาน และการทดสอบสำรองและกู้คืน</p>
+<ul>
+<li><strong>ราคา:</strong> ต่างกันมากเพราะตัวอย่างรวมระบบจัดการเอกสาร การแปลงภาพเป็นข้อความ การค้นหาเชิงความหมาย การนำเข้าข้อมูลทั้งปี และทดสอบเจาะระบบ ส่วน ก-6 ใช้เอกสารจาก ก-1 และเครื่องร่วมของ ก-7</li>
+<li><strong>ดีกว่า 10 ประเด็น:</strong> ผู้ดูแลตั้งเส้นทางงานได้เองไม่ต้องเขียนโปรแกรม กำหนดเวลาเป็นวันทำการพร้อมยกระดับ ผู้ดูแลอนุมัติแทนไม่ได้ ประวัติแก้ไม่ได้และตรวจพบการแก้ หน้าตรวจสถานะไม่แสดงชื่อเจ้าหน้าที่ และชุดทดสอบตรวจรับ 9 กรณี</li>
+<li><strong>น้อยกว่า 7 ประเด็น:</strong> 1 ประเด็นสมาคมตัดออกเอง (ทดสอบเจาะระบบ ย้ายไป ก-11) อีก 6 ประเด็นควรแก้ คือ กำหนดเวลาแล้วเสร็จ งวดเงิน มูลค่าผลงาน การบังคับสาธิต ทดสอบสำรองและกู้คืน และการเข้าดูแลระบบตามรอบ</li>
+<li><strong>ขัดกับผังหลัก:</strong> ข้อ 6.2.9 (3) และ 6.2.4 (4) ให้ ก-6 เชื่อมกับ ก-1 ก-2 และ LINE OA โดยตรง ต้องเขียนให้ช่องทางเข้ามาทาง ก-10 และ ก-7 และระบบงานเชื่อมกันผ่านส่วนเชื่อมต่อกลางของ ก-7</li>
+<li><strong>ข้อเสนอ:</strong> แก้ TOR 8 จุดตามส่วนที่ 6 ไม่ต้องเพิ่มวงเงิน หน้านี้เป็นฉบับให้ตรวจ ยังไม่ได้แก้ไฟล์ TOR</li>
+</ul>
+</section>
+<section id="1-เอกสารที่ใช้และวิธีเปรียบเทียบ" class="level2">
+<h2>1. เอกสารที่ใช้และวิธีเปรียบเทียบ</h2>
+<p>รายงานนี้เทียบ TOR ก-6 ของสมาคมกับ TOR ตัวอย่างในโฟลเดอร์ "ข้อ 6. ระบบติดตามสถานะการดำเนินงาน (VHV TRACKING)" ซึ่งมี 1 ฉบับ และใช้ไฟล์ขั้นตอนการพัฒนาระบบ (.md) วิเคราะห์ราคาและความเป็นไปได้</p>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ชื่อย่อในรายงาน</th>
+<th>เอกสาร</th>
+<th>หน่วยงาน</th>
+<th>วงเงิน (บาท)</th>
+<th>ระยะเวลา</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><button type="button" class="linkish" data-pdf="../20240613-154420-%28tor%29.pdf" data-title="PDF-1">PDF-1 เปิด PDF</button></td>
+<td>20240613-154420-(tor).pdf — ระบบจัดการเอกสารอิเล็กทรอนิกส์ (DMS) และระบบสืบค้นข้อมูลอัจฉริยะ ฉบับสแกน 20 หน้า อ่านด้วย OCR และตรวจตัวเลขจากภาพหน้า 2 9 และ 11</td>
+<td>การประปาส่วนภูมิภาค (กปภ.) ปีงบ 2567</td>
+<td class="num">9,818,611</td>
+<td>300 วัน</td>
+</tr>
+<tr class="even">
+<td>ก-6 ของเรา</td>
+<td>TOR_ระบบติดตามสถานะการดำเนินงาน_VHV_Tracking.docx</td>
+<td>สมาคม</td>
+<td class="num">600,000</td>
+<td>ไม่ได้ระบุ</td>
+</tr>
+<tr class="odd">
+<td>.md</td>
+<td>ขั้นตอนการพัฒนาระบบ_VHV_Tracking.md (สถาปัตยกรรม เส้นทางงาน API ชุดทดสอบ)</td>
+<td>สมาคม</td>
+<td>ใช้วิเคราะห์</td>
+<td>ประมาณ 4.5 เดือน</td>
+</tr>
+</tbody>
+</table></div>
+<p>เกณฑ์ตัดสินในแต่ละประเด็น</p>
+<ul>
+<li><strong>ดีกว่า:</strong> TOR ของเรากำหนดได้ชัดกว่า ตรวจรับได้ง่ายกว่า หรือคุ้มครองสมาคมได้มากกว่า</li>
+<li><strong>เท่ากัน:</strong> กำหนดในระดับใกล้เคียงกัน</li>
+<li><strong>น้อยกว่า:</strong> ตัวอย่างกำหนดไว้ แต่ของเราไม่มีหรือหลวมกว่า แยกเป็น "ตั้งใจตัดออก" กับ "ควรเพิ่ม"</li>
+</ul>
+<p>PDF-1 มีส่วนที่ใช้ร่วมกับ ก-6 คือ การกำหนดสิทธิ์ตามโครงสร้างองค์กร การแจ้งเตือน การขออนุมัติเข้าถึงเอกสาร บันทึกการใช้งาน และเงื่อนไขสัญญา ส่วนการแปลงภาพเป็นข้อความและการค้นหาเชิงความหมายเป็นขอบเขตของ ก-1 และ ก-3 จึงไม่นำมาเทียบ</p>
+</section>
+<section id="2-เปรียบเทียบเนื้อหาทีละประเด็น" class="level2">
+<h2>2. เปรียบเทียบเนื้อหาทีละประเด็น</h2>
+<p>ก-6 กำหนดกลไกการติดตามงานได้ละเอียดกว่าทุกด้าน ส่วนที่หลวมกว่าอยู่ที่เงื่อนไขสัญญาและการทดสอบระบบโดยรวม</p>
+<section id="21-เส้นทางงานและการติดตาม" class="level3">
+<h3>2.1 เส้นทางงานและการติดตาม</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ประเด็น</th>
+<th>PDF-1 กปภ.</th>
+<th>ก-6 ของเรา</th>
+<th>ผล</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ลักษณะงาน</td>
+<td>จัดเก็บ ค้นหา และขออนุมัติเข้าถึงเอกสาร</td>
+<td>ติดตามทุกเรื่องว่าอยู่ขั้นไหน ค้างที่ใคร นานเท่าไร</td>
+<td><span class="tag good">เหมาะกับสมาคม</span></td>
+</tr>
+<tr class="even">
+<td>ตั้งเส้นทางงาน</td>
+<td>ไม่กำหนด</td>
+<td>ผู้ดูแลสร้างประเภทเรื่อง ขั้นตอน ผู้รับผิดชอบ เงื่อนไขส่งต่อ เองได้ ตั้งให้พร้อม [5] ประเภท (6.2.3 (3))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>รูปแบบขั้นตอน</td>
+<td>—</td>
+<td>ตามลำดับ · พร้อมกันครบทุกคน · ผู้ใดผู้หนึ่ง · ครบตามจำนวน (6.2.3 (4))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>ตีกลับและแก้ไข</td>
+<td>—</td>
+<td>ตีกลับพร้อมเหตุผล กลับไปขั้นเดิม เก็บฉบับก่อนแก้ (6.2.3 (7))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ผู้ปฏิบัติแทน</td>
+<td>—</td>
+<td>มอบหมายตามช่วงเวลา ประวัติแสดงว่าทำแทน (6.2.3 (8))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>เลขที่เรื่องและ QR</td>
+<td>—</td>
+<td>เลขไม่ซ้ำพร้อม QR สำหรับติดตาม (6.2.3 (5))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ตรวจสถานะโดยผู้ยื่น/สมาชิก</td>
+<td>—</td>
+<td>เห็นเฉพาะขั้นปัจจุบัน วันที่ยื่น วันคาดว่าเสร็จ ไม่แสดงชื่อเจ้าหน้าที่ (6.2.3 (13))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>ลงนามดิจิทัล</td>
+<td>—</td>
+<td>ขั้นที่ต้องลงนามส่งไประบบลงนาม แล้วไปต่อเมื่อได้ผล (6.2.3 (10))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="22-กำหนดเวลา-แจ้งเตือน-และรายงาน" class="level3">
+<h3>2.2 กำหนดเวลา แจ้งเตือน และรายงาน</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ประเด็น</th>
+<th>PDF-1 กปภ.</th>
+<th>ก-6 ของเรา</th>
+<th>ผล</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>กำหนดเวลา</td>
+<td>—</td>
+<td>คิดเป็นวันทำการตามปฏิทินวันหยุดที่ตั้งได้ (6.2.4 (1))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>แจ้งเตือน</td>
+<td>แจ้งผู้เกี่ยวข้องตามเงื่อนไขที่กำหนด</td>
+<td>แจ้งเมื่อเรื่องมาถึง ใกล้ครบ เกินกำหนด และยกระดับถึงผู้บังคับบัญชา (6.2.4 (2))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ข้อความออกนอกระบบ</td>
+<td>—</td>
+<td>ไม่มีข้อมูลส่วนบุคคล มีเพียงเลขที่เรื่อง ประเภท และลิงก์ (6.2.4 (4))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>ภาพรวมและรายงาน</td>
+<td>รายงานจำนวนเอกสาร</td>
+<td>ภาพรวมตามสถานะ ฝ่าย จังหวัด เวลาเฉลี่ยต่อขั้น (คอขวด) + รายงาน 4 ชนิด ส่งออก Excel/PDF (6.2.5)</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="23-ความปลอดภัยและประวัติ" class="level3">
+<h3>2.3 ความปลอดภัยและประวัติ</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ประเด็น</th>
+<th>PDF-1 กปภ.</th>
+<th>ก-6 ของเรา</th>
+<th>ผล</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>สิทธิ์ตามโครงสร้าง</td>
+<td>กำหนดตามโครงสร้างองค์กร</td>
+<td>ตามบทบาท + เจ้าหน้าที่จังหวัดเห็นเฉพาะจังหวัดตน (6.2.3 (1)–(2))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>เข้าระบบครั้งเดียว</td>
+<td>รองรับ</td>
+<td>รองรับ + ยืนยัน 2 ชั้นสำหรับผู้อนุมัติ (6.2.8 (3))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ผู้ดูแลอนุมัติแทน</td>
+<td>—</td>
+<td>ห้าม และมีกรณีทดสอบ (6.2.8 (6))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="even">
+<td>บันทึกการใช้งาน</td>
+<td>Login/Logout การแก้ไข การเปิดดู ส่งออกได้</td>
+<td>เท่ากัน + ประวัติแก้ไม่ได้แม้ผู้ดูแล และตรวจพบการแก้ (6.2.6 (2))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>เรื่องลับ</td>
+<td>บันทึกและแจ้งเมื่อเข้าดูข้อมูลลับ</td>
+<td>เห็นเฉพาะผู้มีสิทธิ์ แจ้งเตือนเมื่อเปิดดู (6.2.3 (14), 6.2.6 (5))</td>
+<td><span class="tag same">เท่ากัน</span></td>
+</tr>
+<tr class="even">
+<td>ที่ติดตั้ง</td>
+<td>แนะนำ On-Premise หรือคลาวด์</td>
+<td>เครื่องของสมาคมทั้งหมด รวมเครื่องมือพัฒนาและเฝ้าระวัง (6.2.7 (1))</td>
+<td><span class="tag good">ดีกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ทดสอบเจาะระบบ</td>
+<td>ส่งรายงานทดสอบเจาะระบบในงวด 3</td>
+<td>ไม่มี ใช้ตรวจรหัสต้นฉบับแทน (6.2.7 (5))</td>
+<td><span class="tag cut">ตั้งใจตัดออก (อยู่ใน ก-11)</span></td>
+</tr>
+<tr class="even">
+<td>ทดสอบสำรองและกู้คืน</td>
+<td>ทดสอบ Backup and Recovery</td>
+<td>ให้คำแนะนำและแผนกู้คืน (6.2.1 (3), 6.2.7 (6))</td>
+<td><span class="tag less">น้อยกว่า ควรเพิ่มกรณีทดสอบ</span></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="24-เงื่อนไขสัญญาและการคุมงาน" class="level3">
+<h3>2.4 เงื่อนไขสัญญาและการคุมงาน</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>ประเด็น</th>
+<th>PDF-1 กปภ.</th>
+<th>ก-6 ของเรา</th>
+<th>ผล</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ระยะเวลาแล้วเสร็จ</td>
+<td>300 วัน ระบุวันส่งมอบแต่ละงวด</td>
+<td>ไม่ได้ระบุ (ข้อ 8)</td>
+<td><span class="tag less">น้อยกว่า ต้องเพิ่ม</span></td>
+</tr>
+<tr class="even">
+<td>เกณฑ์คัดเลือก</td>
+<td>ราคา 30 : เทคนิค 70 ผ่านขั้นต่ำ 80 + ทดสอบทางเทคนิค</td>
+<td>เฉพาะเจาะจง อาจขอสาธิต (7.2)</td>
+<td><span class="tag less">น้อยกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ผลงานอ้างอิง</td>
+<td>1 สัญญา ไม่น้อยกว่า 3,000,000 บาท ภายใน 5 ปี</td>
+<td>[1] งาน ไม่กำหนดมูลค่า (5.5)</td>
+<td><span class="tag less">น้อยกว่า ควรกำหนดมูลค่า</span></td>
+</tr>
+<tr class="even">
+<td>งวดเงิน</td>
+<td>4 งวด 20/30/30/20</td>
+<td>2 งวด [40]/[60]</td>
+<td><span class="tag less">น้อยกว่า</span></td>
+</tr>
+<tr class="odd">
+<td>ค่าปรับล่าช้า</td>
+<td>0.1% ของวงเงินสัญญาต่อวัน</td>
+<td>0.10% ของงวดที่ล่าช้า (10.1)</td>
+<td><span class="tag less">น้อยกว่า (ตัวอย่างเข้มกว่า)</span></td>
+</tr>
+<tr class="even">
+<td>รับประกัน</td>
+<td>12 เดือน เร่งด่วนตอบใน 2 ชม. + เข้าดูแลทุก 3 เดือน</td>
+<td>12 เดือน ตอบ 2 ชม. แก้ [8] ชม. + ช่วยตั้งค่าเส้นทางเพิ่ม (11)</td>
+<td><span class="tag same">เท่ากัน ควรเพิ่มการเข้าดูแลตามรอบ</span></td>
+</tr>
+<tr class="odd">
+<td>อบรม</td>
+<td>ผู้ดูแล 20 คน ผู้ใช้หลายรุ่น</td>
+<td>ผู้ดูแล [5] คน [1] วัน + ผู้ใช้ (6.7.1)</td>
+<td>เหมาะกับขนาดสมาคม</td>
+</tr>
+<tr class="even">
+<td>Source Code</td>
+<td>ส่งมอบทั้งหมด</td>
+<td>ส่งมอบพร้อมไฟล์ตั้งค่าเส้นทางงาน (6.8.1)</td>
+<td><span class="tag same">เท่ากัน</span></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</section>
+<section id="3-เปรียบเทียบราคาและสัดส่วนราคา" class="level2">
+<h2>3. เปรียบเทียบราคาและสัดส่วนราคา</h2>
+<p>ก-6 ใช้เงินราว 6% ของ PDF-1 เพราะงานของ ก-6 คือเส้นทางงานและการติดตาม ไม่รวมระบบจัดการเอกสาร การแปลงภาพเป็นข้อความ การค้นหา และการนำเข้าข้อมูลทั้งปี ซึ่งอยู่ใน ก-1 และ ก-3</p>
+<section id="31-ราคารวมและสิ่งที่รวมอยู่ในราคา" class="level3">
+<h3>3.1 ราคารวมและสิ่งที่รวมอยู่ในราคา</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>รายการ</th>
+<th>PDF-1 กปภ.</th>
+<th>ก-6 ของเรา</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>วงเงินรวม (บาท)</td>
+<td class="num">9,818,611</td>
+<td class="num">600,000</td>
+</tr>
+<tr class="even">
+<td>เครื่องแม่ข่าย</td>
+<td>ไม่ระบุในราคา</td>
+<td>ไม่รวม ใช้เครื่องร่วมของ ก-7</td>
+</tr>
+<tr class="odd">
+<td>ระบบจัดการเอกสาร + OCR + ค้นหา</td>
+<td>รวม</td>
+<td>ไม่รวม (ใช้ ก-1 และ ก-3)</td>
+</tr>
+<tr class="even">
+<td>นำเข้าข้อมูล</td>
+<td>ข้อมูลทั้งปีงบประมาณ</td>
+<td>เฉพาะเรื่องที่ค้าง ณ วันเริ่มใช้ (6.2.1 (4))</td>
+</tr>
+<tr class="odd">
+<td>ทดสอบเจาะระบบ</td>
+<td>รวม</td>
+<td>ไม่รวม (ก-11)</td>
+</tr>
+<tr class="even">
+<td>อบรม คู่มือ รับประกัน 1 ปี</td>
+<td>รวม</td>
+<td>รวม</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="32-สัดส่วนการจ่ายเงิน" class="level3">
+<h3>3.2 สัดส่วนการจ่ายเงิน</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>งวด</th>
+<th>PDF-1 กปภ.</th>
+<th>ก-6 ของเรา</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>แผนงาน</td>
+<td>งวด 1 = 20% (30 วัน)</td>
+<td>งวด 1 = [40]% (240,000) แผน + ออกแบบ + ต้นแบบ</td>
+</tr>
+<tr class="even">
+<td>ความต้องการและออกแบบ</td>
+<td>งวด 2 = 30% (90 วัน)</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>พัฒนาและทดสอบ</td>
+<td>งวด 3 = 30% (120 วัน)</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>ส่งมอบทั้งหมด</td>
+<td>งวด 4 = 20% (300 วัน)</td>
+<td>งวด 2 = [60]% (360,000)</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="33-สัดส่วนราคาของ-ก-6-แยกตามเนื้องาน-ประมาณการจากไฟล์-md" class="level3">
+<h3>3.3 สัดส่วนราคาของ ก-6 แยกตามเนื้องาน (ประมาณการจากไฟล์ .md)</h3>
+<p>ตารางนี้ประมาณจากปริมาณงานในไฟล์ .md เพื่อดูความสมเหตุสมผลของวงเงินและงวดเงิน ไม่ใช่ราคากลาง</p>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>เนื้องาน (ข้อใน TOR)</th>
+<th>งานหลักจากไฟล์ .md</th>
+<th>สัดส่วน</th>
+<th>ประมาณการ (บาท)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>สำรวจและออกแบบ (6.2.1, 6.3 ระยะ 1–2)</td>
+<td>สัมภาษณ์ 5 ประเภทเรื่อง ออกแบบเส้นทาง ต้นแบบหน้าจอ</td>
+<td>15%</td>
+<td class="num">90,000</td>
+</tr>
+<tr class="even">
+<td>ตัวจัดเส้นทางงาน (6.2.3 (3)–(8))</td>
+<td>ตารางตั้งค่า 4 รูปแบบขั้นตอน ตีกลับ ทำแทน</td>
+<td>25%</td>
+<td class="num">150,000</td>
+</tr>
+<tr class="odd">
+<td>หน้าจอยื่นเรื่อง งานของฉัน ค้นหา ตรวจสถานะ (6.2.3)</td>
+<td>หน้าเว็บรองรับมือถือ ปี พ.ศ. QR</td>
+<td>15%</td>
+<td class="num">90,000</td>
+</tr>
+<tr class="even">
+<td>กำหนดเวลา แจ้งเตือน ยกระดับ (6.2.4)</td>
+<td>งานสแกนทุก 15 นาที วันทำการ สรุปรายวัน</td>
+<td>10%</td>
+<td class="num">60,000</td>
+</tr>
+<tr class="odd">
+<td>ภาพรวมและรายงาน (6.2.5)</td>
+<td>4 การ์ด 3 กราฟ 4 รายงาน Excel/PDF</td>
+<td>10%</td>
+<td class="num">60,000</td>
+</tr>
+<tr class="even">
+<td>ประวัติ ความปลอดภัย เชื่อมต่อ (6.2.6, 6.2.8–6.2.9)</td>
+<td>ประวัติเชื่อมค่าแฮช สิทธิ์รายจังหวัด API เชื่อม ก-1 ก-2 ก-7</td>
+<td>15%</td>
+<td class="num">90,000</td>
+</tr>
+<tr class="odd">
+<td>ทดสอบ ติดตั้ง อบรม คู่มือ (6.6–6.8)</td>
+<td>9 กรณีตรวจรับ นำเข้าเรื่องค้าง อบรม</td>
+<td>10%</td>
+<td class="num">60,000</td>
+</tr>
+<tr class="even">
+<td>รวม</td>
+<td></td>
+<td>100%</td>
+<td class="num">600,000</td>
+</tr>
+</tbody>
+</table></div>
+<p>ข้อสังเกต: งวด 1 จ่าย [40]% ให้เอกสารแผน ออกแบบ และต้นแบบ ขณะที่งานส่วนนี้มีสัดส่วนราว 15% ตัวอย่างจ่ายงวดแรก 20% และกระจายเป็น 4 งวด</p>
+</section>
+</section>
+<section id="4-ตารางสรุป-ดีกว่า--น้อยกว่า" class="level2">
+<h2>4. ตารางสรุป ดีกว่า / น้อยกว่า</h2>
+<p>TOR ก-6 ดีกว่าตัวอย่าง 10 ประเด็น น้อยกว่า 7 ประเด็น ในจำนวนนี้ 1 ประเด็นสมาคมตั้งใจตัดออก อีก 6 ประเด็นควรแก้ก่อนประกาศ</p>
+<section id="41-ประเด็นที่-ก-6-ดีกว่า" class="level3">
+<h3>4.1 ประเด็นที่ ก-6 ดีกว่า</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>ประเด็น</th>
+<th>ดีกว่าอย่างไร</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>ตั้งเส้นทางงานเอง</td>
+<td>ผู้ดูแลสร้างประเภทเรื่องใหม่ 3 ขั้นขึ้นไปได้โดยไม่แก้โปรแกรม มีกรณีทดสอบ</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>รูปแบบขั้นตอนครบ</td>
+<td>ตามลำดับ พร้อมกัน ผู้ใดผู้หนึ่ง และครบตามจำนวน</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>กำหนดเวลาเป็นวันทำการ</td>
+<td>ปฏิทินวันหยุดตั้งได้ เตือนก่อนครบและยกระดับเมื่อเกิน</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>สถานะเฉพาะเจาะจง</td>
+<td>บอกขั้นและผู้รับผิดชอบปัจจุบัน พร้อมจำนวนวันที่ค้าง</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>ตีกลับแล้วกลับขั้นเดิม</td>
+<td>เก็บฉบับก่อนแก้ ไม่ต้องเริ่มใหม่</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>ผู้ดูแลอนุมัติแทนไม่ได้</td>
+<td>แยกหน้าที่ผู้ดูแลกับผู้อนุมัติ</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>ประวัติแก้ไม่ได้</td>
+<td>แก้ในฐานข้อมูลโดยตรงแล้วตรวจพบ</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>ตรวจสถานะโดยไม่เปิดเผยข้อมูลภายใน</td>
+<td>ไม่แสดงชื่อเจ้าหน้าที่หรือความเห็น</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>ข้อความแจ้งเตือนไม่มีข้อมูลส่วนบุคคล</td>
+<td>มีเพียงเลขที่เรื่อง ประเภท และลิงก์</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>ชุดทดสอบตรวจรับ 9 กรณี</td>
+<td>ผ่าน/ไม่ผ่านชัด รวมการจับข้อมูลขาออก</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="42-ประเด็นที่-ก-6-น้อยกว่า" class="level3">
+<h3>4.2 ประเด็นที่ ก-6 น้อยกว่า</h3>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>ประเด็น</th>
+<th>ตัวอย่างกำหนด</th>
+<th>ประเภท</th>
+<th>ข้อเสนอ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>ทดสอบเจาะระบบ</td>
+<td>รายงานทดสอบเจาะระบบ</td>
+<td><span class="tag cut">ตั้งใจตัดออก</span></td>
+<td>คงไว้ ทำรวมใน ก-11</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>กำหนดเวลาแล้วเสร็จ</td>
+<td>300 วัน ระบุวันส่งรายงวด</td>
+<td>ควรเพิ่ม</td>
+<td>[150] วัน ตามแผน 4.5 เดือนในไฟล์ .md</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>งวดเงิน</td>
+<td>4 งวด งวดแรก 20%</td>
+<td>ควรเพิ่ม</td>
+<td>3 งวด [20]/[45]/[35]</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>มูลค่าผลงาน</td>
+<td>ไม่น้อยกว่า 3,000,000 บาท</td>
+<td>ควรเพิ่ม</td>
+<td>ไม่น้อยกว่า [300,000] บาท</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>บังคับสาธิต</td>
+<td>ทดสอบทางเทคนิคประกอบคะแนน</td>
+<td>ควรเพิ่ม</td>
+<td>ต้องสาธิตสร้างประเภทเรื่อง 3 ขั้นและการยกระดับ</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>ทดสอบสำรองและกู้คืน</td>
+<td>ทดสอบ Backup and Recovery</td>
+<td>ควรเพิ่ม</td>
+<td>เพิ่มกรณีทดสอบที่ 10 กู้คืนจากสำรองบนเครื่องทดสอบ</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>เข้าดูแลตามรอบ</td>
+<td>เข้าดูแลทุก 3 เดือนช่วงรับประกัน</td>
+<td>ควรเพิ่ม</td>
+<td>ทบทวนระบบและเส้นทางงานทุก [6] เดือนช่วงรับประกัน</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+</section>
+<section id="5-ผังการเชื่อมโยงของ-ก-6" class="level2">
+<h2>5. ผังการเชื่อมโยงของ ก-6</h2>
+<figure class="sheet"><div class="scroll"><svg viewBox="0 0 1200 526" xmlns="http://www.w3.org/2000/svg" role="img" style="min-width:980px"><title>ตำแหน่งของ ก-6 ในผังหลัก</title><defs><marker id="ma" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#475569"/></marker><marker id="mh" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1e3a8a"/></marker><marker id="mr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#dc2626"/></marker><marker id="mt" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#0d9488"/></marker></defs><rect width="1200" height="526" fill="#ffffff"/><rect x="8" y="18" width="1184" height="500" rx="10" fill="rgba(220,38,38,.02)" stroke="#dc2626" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="4,4"/><rect x="24" y="10" width="300" height="17" fill="#ffffff"/><text x="174" y="23" fill="#dc2626" font-size="12.5" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-11 · ป้องกัน · สำรอง · กู้คืน ครอบทุกระบบ</text><rect x="20" y="44" width="200" height="380" rx="8" fill="rgba(15,23,42,.02)" stroke="#2563eb" stroke-opacity=".45" stroke-width="1"/><rect x="32" y="35" width="65.80000000000001" height="17" rx="2" fill="#ffffff"/><text x="64.9" y="48" fill="#2563eb" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ช่องทาง</text><path d="M 212,106 H 256" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#ma)"/><path d="M 212,186 H 256" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#ma)"/><path d="M 212,266 H 256" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#ma)"/><path d="M 212,358 H 256" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#ma)"/><path d="M 340,322 V 294" fill="none" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#mh)"/><rect x="348" y="298" width="103.60000000000001" height="17" rx="2" fill="#ffffff"/><text x="399.8" y="311" fill="#1e3a8a" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ขอสรุปงานค้าง</text><path d="M 420,150 H 476" fill="none" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#mh)"/><rect x="428.6" y="126" width="38.8" height="17" rx="2" fill="#ffffff"/><text x="448.0" y="139" fill="#1e3a8a" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ผ่าน</text><path d="M 650,120 H 716" fill="none" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#mh)"/><rect x="663.6" y="96" width="38.8" height="17" rx="2" fill="#ffffff"/><text x="683.0" y="109" fill="#1e3a8a" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">คำขอ</text><path d="M 716,200 H 654" fill="none" stroke="#0d9488" stroke-width="1.3" stroke-dasharray="5,4" marker-end="url(#mt)"/><rect x="647.6" y="176" width="74.8" height="17" rx="2" fill="#ffffff"/><text x="685.0" y="189" fill="#0d9488" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">แจ้งเตือน</text><path d="M 716,290 H 654" fill="none" stroke="#0d9488" stroke-width="1.3" marker-end="url(#mt)"/><rect x="647.6" y="266" width="74.8" height="17" rx="2" fill="#ffffff"/><text x="685.0" y="279" fill="#0d9488" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">เชื่อมต่อ</text><path d="M 515,350 V 416" fill="none" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#mh)"/><path d="M 615,350 V 380 H 705 V 416" fill="none" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#mh)"/><path d="M 480,330 H 424" fill="none" stroke="#1e3a8a" stroke-width="1.3" marker-end="url(#mh)"/><rect x="432.6" y="334" width="38.8" height="17" rx="2" fill="#ffffff"/><text x="452.0" y="347" fill="#1e3a8a" font-size="12" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ตรวจ</text><path d="M 1024,110 H 984" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#ma)"/><path d="M 1024,230 H 984" fill="none" stroke="#475569" stroke-width="1.3" marker-end="url(#ma)"/><rect x="36" y="70" width="176" height="72" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="44" y="78" width="37" height="17" rx="2" fill="none" stroke="#2563eb" stroke-opacity=".6" stroke-width=".8"/><text x="62.5" y="91" fill="#2563eb" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-8</text><text x="124.0" y="114" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">LINE OA เจ้าหน้าที่</text><text x="124.0" y="132" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ลิงก์งานรอดำเนินการ</text><rect x="36" y="150" width="176" height="72" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="44" y="158" width="37" height="17" rx="2" fill="none" stroke="#2563eb" stroke-opacity=".6" stroke-width=".8"/><text x="62.5" y="171" fill="#2563eb" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-4</text><text x="124.0" y="194" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ศูนย์บริการ 24 ชม.</text><text x="124.0" y="212" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ตอบสถานะให้ผู้โทร</text><rect x="36" y="230" width="176" height="72" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><text x="124.0" y="265.0" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">สมาชิก · ผู้ยื่น</text><text x="124.0" y="283.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ตรวจด้วยเลขที่เรื่อง/QR</text><rect x="36" y="322" width="176" height="72" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="44" y="330" width="37" height="17" rx="2" fill="none" stroke="#2563eb" stroke-opacity=".6" stroke-width=".8"/><text x="62.5" y="343" fill="#2563eb" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-9</text><text x="124.0" y="366" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">LINE OA ประธาน</text><text x="124.0" y="384" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ถามเรื่องค้างของศูนย์</text><rect x="260" y="60" width="160" height="230" rx="6" fill="#eef2fb" stroke="#1e3a8a" stroke-width="1.6"/><rect x="268" y="68" width="46" height="17" rx="2" fill="none" stroke="#1e3a8a" stroke-opacity=".6" stroke-width=".8"/><text x="291.0" y="81" fill="#1e3a8a" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-10</text><text x="340.0" y="156.0" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">สารบัญไฟล์</text><text x="340.0" y="174.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ด่านก่อนเข้า ก-7</text><text x="340.0" y="191.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ตรวจสิทธิ์</text><text x="340.0" y="208.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ตรวจรหัสติดตาม</text><rect x="260" y="322" width="160" height="80" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="268" y="330" width="37" height="17" rx="2" fill="none" stroke="#0d9488" stroke-opacity=".6" stroke-width=".8"/><text x="286.5" y="343" fill="#0d9488" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-3</text><text x="340.0" y="366" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ปัญญาประดิษฐ์</text><text x="340.0" y="384" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">วิเคราะห์ · ตรวจ</text><rect x="480" y="60" width="170" height="290" rx="6" fill="#eef2fb" stroke="#1e3a8a" stroke-width="1.6"/><rect x="488" y="68" width="37" height="17" rx="2" fill="none" stroke="#1e3a8a" stroke-opacity=".6" stroke-width=".8"/><text x="506.5" y="81" fill="#1e3a8a" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-7</text><text x="565.0" y="177.0" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ศูนย์กลางข้อมูล</text><text x="565.0" y="195.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">API กลาง</text><text x="565.0" y="212.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ข้อมูลสมาชิก</text><text x="565.0" y="229.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ส่งต่อคำขอ</text><text x="565.0" y="246.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ส่งข้อความออก LINE</text><rect x="720" y="60" width="264" height="290" rx="6" fill="#ecfdf8" stroke="#0d9488" stroke-width="1.8"/><rect x="728" y="68" width="37" height="17" rx="2" fill="none" stroke="#0d9488" stroke-opacity=".6" stroke-width=".8"/><text x="746.5" y="81" fill="#0d9488" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-6</text><text x="852.0" y="159.0" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ติดตามสถานะ</text><text x="852.0" y="177.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ตัวจัดเส้นทางงาน</text><text x="852.0" y="194.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">กำหนดเวลา · ยกระดับ</text><text x="852.0" y="211.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">งานของฉัน</text><text x="852.0" y="228.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ตรวจสถานะ</text><text x="852.0" y="245.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ภาพรวม · รายงาน</text><text x="852.0" y="262.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ประวัติแก้ไม่ได้</text><rect x="440" y="420" width="150" height="66" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="448" y="428" width="37" height="17" rx="2" fill="none" stroke="#0d9488" stroke-opacity=".6" stroke-width=".8"/><text x="466.5" y="441" fill="#0d9488" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-1</text><text x="515.0" y="464" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">เอกสารดิจิทัล</text><text x="515.0" y="482" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">เก็บไฟล์แนบ</text><rect x="630" y="420" width="150" height="66" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><rect x="638" y="428" width="37" height="17" rx="2" fill="none" stroke="#0d9488" stroke-opacity=".6" stroke-width=".8"/><text x="656.5" y="441" fill="#0d9488" font-size="12" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ก-2</text><text x="705.0" y="464" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ลงนามดิจิทัล</text><text x="705.0" y="482" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ขั้นที่ต้องลงนาม</text><rect x="1024" y="70" width="156" height="80" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><text x="1102.0" y="109.0" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">หน้าเว็บ ก-6</text><text x="1102.0" y="127.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">เจ้าหน้าที่ · ผู้อนุมัติ</text><rect x="1024" y="190" width="156" height="80" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1"/><text x="1102.0" y="229.0" fill="#0f172a" font-size="15" font-weight="600" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">หน้าผู้ดูแล</text><text x="1102.0" y="247.0" fill="#475569" font-size="12.5" font-weight="400" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ตั้งเส้นทาง · วันหยุด</text><text x="1000" y="470" fill="#64748b" font-size="13" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ข้อมูลสมาชิกอ้างจาก ก-7 ไม่เก็บซ้ำใน ก-6</text><text x="1000" y="492" fill="#64748b" font-size="13" font-weight="500" font-family="'Sarabun','Leelawadee UI','Tahoma',sans-serif" text-anchor="middle">ข้อความออก LINE มีเพียงเลขที่เรื่อง ประเภท ลิงก์</text></svg></div><figcaption>ผังการเชื่อมโยงของ ก-6 ตามผังหลัก: ช่องทางผู้ใช้และ AI ผ่าน ก-10 และ ก-7 ก่อนถึง ก-6</figcaption></figure>
+<p>ก-6 เป็นระบบงานที่อยู่หลัง ก-7 คำขอจากช่องทาง LINE ของเจ้าหน้าที่ (ก-8) และการตรวจสถานะของสมาชิกต้องผ่าน ก-10 และ ก-7 ก่อน ส่วนการแนบไฟล์ (ก-1) การลงนาม (ก-2) และการเรียกโปรแกรมตรวจ (ก-3) ทำผ่านส่วนเชื่อมต่อกลางของ ก-7</p>
+</section>
+<section id="6-ข้อเสนอแนะการปรับ-tor-ก-6-รอตรวจ-ยังไม่แก้ไฟล์" class="level2">
+<h2>6. ข้อเสนอแนะการปรับ TOR ก-6 (รอตรวจ ยังไม่แก้ไฟล์)</h2>
+<div class="tbl wide"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>ข้อใน TOR</th>
+<th>ปรับเป็น</th>
+<th>มาจาก</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>6.2.9 (3)</td>
+<td>การเชื่อมต่อกับระบบบริหารจัดการเอกสาร ระบบลงนาม และ LINE Official Account ต้องทำผ่านส่วนเชื่อมต่อกลางของระบบศูนย์กลางการสื่อสาร และคำขอจากช่องทางผู้ใช้ต้องผ่านระบบสารบัญไฟล์และการเข้าถึงเอกสารก่อน</td>
+<td>ผังหลัก vhv-master-flow</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>6.2.4 (4)</td>
+<td>ระบุว่าการส่งแจ้งเตือนผ่าน LINE ส่งผ่านระบบศูนย์กลางการสื่อสาร ข้อความมีเพียงเลขที่เรื่อง ประเภท และลิงก์</td>
+<td>ผังหลัก · หลัก LINE ส่งลิงก์เท่านั้น</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>8</td>
+<td>เพิ่มกำหนดแล้วเสร็จภายใน [150] วัน และวันส่งมอบรายงวด</td>
+<td>PDF-1 · ไฟล์ .md 4.5 เดือน</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>8–9</td>
+<td>3 งวด: [20]% แผนและออกแบบ · [45]% ระบบพร้อมทดสอบ · [35]% หลังทดสอบ อบรม และส่งมอบ</td>
+<td>PDF-1 · ส่วนที่ 3.3</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>5.5</td>
+<td>ผลงานไม่น้อยกว่า [300,000] บาทต่อสัญญา</td>
+<td>PDF-1</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>7.2</td>
+<td>เปลี่ยน "อาจขอให้สาธิต" เป็น "ต้องสาธิต" การสร้างประเภทเรื่อง 3 ขั้นผ่านหน้าจอ และการแจ้งเตือนเมื่อเกินกำหนด</td>
+<td>PDF-1 ข้อ 5.4</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>6.6.2</td>
+<td>เพิ่มกรณี (10) สำรองข้อมูลแล้วกู้คืนบนสภาพแวดล้อมทดสอบ เรื่องและประวัติครบ และประวัติยังตรวจความต่อเนื่องผ่าน</td>
+<td>PDF-1 Backup and Recovery</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>11</td>
+<td>ช่วงรับประกัน ผู้รับจ้างทบทวนการทำงานและเส้นทางงานร่วมกับสมาคมทุก [6] เดือน</td>
+<td>PDF-1 ข้อ 10.5</td>
+</tr>
+</tbody>
+</table></div>
+<p>ข้อที่ไม่ควรเพิ่ม: ทดสอบเจาะระบบ เพราะสมาคมรวมไว้ใน ก-11 ทุกระบบพร้อมกัน และระบบจัดการเอกสารหรือการค้นหา เพราะอยู่ใน ก-1 และ ก-3</p>
+</section>
+<section id="แหล่งข้อมูล" class="level2">
+<h2>แหล่งข้อมูล</h2>
+<ul>
+<li>20240613-154420-(tor).pdf (กปภ. ระบบ DMS และระบบสืบค้นข้อมูลอัจฉริยะ, 20 หน้า ฉบับสแกน อ่านด้วย OCR และตรวจตัวเลขจากภาพหน้า 2 9 และ 11)</li>
+<li>TOR_ระบบติดตามสถานะการดำเนินงาน_VHV_Tracking.docx และ ขั้นตอนการพัฒนาระบบ_VHV_Tracking.md (ของสมาคม)</li>
+</ul>
+</section>
+</section>
+</article></div></div></main>
+<footer class="foot"><div class="wrap"><span>ก-6 ระบบติดตามสถานะการดำเนินงาน (VHV Tracking) · ปรับล่าสุด 1 ธ.ค. 2569</span><span>ไฟล์ทั้งหมดอยู่ในเครื่องของสมาคม ไม่ต้องต่ออินเทอร์เน็ต</span></div></footer>
+<script>window.SITE={docs:[{"title": "TOR ก-6 ฉบับ Word ปัจจุบัน", "sub": "ยังไม่แก้ตามข้อเสนอ · ฟอนต์ TH SarabunPSK 16", "href": "../TOR_%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%87%E0%B8%B2%E0%B8%99_VHV_Tracking.docx", "type": "docx"}, {"title": "TOR ก-6 ฉบับ PDF", "sub": "สร้างจากไฟล์ Word ปัจจุบัน สำหรับอ่านและพิมพ์", "href": "files/TOR_k6.pdf", "type": "pdf"}, {"title": "PDF-1 TOR กปภ. ระบบ DMS และระบบสืบค้นข้อมูลอัจฉริยะ", "sub": "ตัวอย่างหน่วยงานอื่น · 9,818,611 บาท · ฉบับสแกน 20 หน้า", "href": "../20240613-154420-%28tor%29.pdf", "type": "pdf"}, {"title": "ขั้นตอนการพัฒนาระบบ VHV Tracking (.md)", "sub": "สถาปัตยกรรม เส้นทางงาน API ชุดทดสอบ สำหรับทีมเทคนิค", "href": "../%E0%B8%82%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A_VHV_Tracking.md", "type": "md"}]};</script>
+<script src="assets/js/site.js"></script>
+</body></html>
